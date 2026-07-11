@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+app.db
+app/uploads/*
+!app/uploads/.gitkeep
+.git/
+.gitignore
+*.md
